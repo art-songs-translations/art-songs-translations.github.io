@@ -4,7 +4,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,'Times
 main{max-width:860px;margin:0 auto;padding:24px 16px 48px}
 a{color:var(--accent)} header a{text-decoration:none;color:var(--ink)}
 header{border-bottom:1px solid var(--line);padding:14px 16px;text-align:center;letter-spacing:.08em}
-h1{font-weight:normal;font-size:1.9em;margin:.4em 0 .1em} .meta{color:var(--muted);margin:0 0 1em}
+h1{font-weight:normal;font-size:1.9em;margin:.4em 0 .1em;overflow-wrap:break-word} .meta{color:var(--muted);margin:0 0 1em}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;margin:1.2em 0}
 .pair .en{font-style:italic;border-left:1px solid var(--line);padding-left:16px}
 .st{margin-bottom:1em}
